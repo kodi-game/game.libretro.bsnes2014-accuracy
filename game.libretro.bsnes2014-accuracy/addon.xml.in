@@ -31,6 +31,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Nintendo - SNES / SFC (bsnes 2014 Accuracy)</summary>
 		<summary lang="cs_CZ">Nintendo - SNES / SFC (bsnes 2014 Accuracy)</summary>
 		<summary lang="da_DK">Nintendo - SNES / SFC (bsnes 2014 Accuracy)</summary>
 		<summary lang="en_GB">Nintendo - SNES / SFC (bsnes 2014 Accuracy)</summary>
@@ -41,6 +42,7 @@
 		<summary lang="ru_RU">Nintendo - SNES / SFC (bsnes 2014 Accuracy)</summary>
 		<summary lang="sv_SE">Nintendo - SNES / SFC (bsnes 2014 Accuracy)</summary>
 		<summary lang="zh_CN">任天堂 - SNES / SFC（bsnes 2014 精度）</summary>
+		<description lang="ca_ES">Una bifurcació de bSNES per a libretro, tan fidel a la versió original com sigui possible.[CR][CR]El perfil [I]Accuracy[/I] prioritza la precisió a costa del rendiment.</description>
 		<description lang="cs_CZ">Verze odvozená od bSNES pro libretro. Snaží se zůstat co nejblíže upstreamu.[CR][CR]Profil [I]Accuracy[/I] se zaměřuje na přesnost na úkor výkonu.</description>
 		<description lang="da_DK">En libretro-fork af bSNES. Så tæt på upstream som muligt.[CR][CR]Profilen [I]Nøjagtighed[/I] fokuserer på nøjagtighed på bekostning af ydeevne.</description>
 		<description lang="de_DE">Eine libretro-Fork von bSNES. So nah am Vorbild wie möglich.[CR][CR]Das Profil [I]Genauigkeit[/I] zielt auf Präzision auf Kosten der Leistung.</description>
@@ -52,6 +54,7 @@
 		<description lang="ru_RU">Форк bSNES в стиле Libretro. Максимально приближен к апстриму.[CR][CR]Профиль [I]Точность[/I] фокусируется на точности в ущерб производительности.</description>
 		<description lang="sv_SE">En libretro-förgrening av bSNES. Så nära uppströms som möjligt.[CR][CR]Profilen [I]Noggrannhet[/I] fokuserar på noggrannhet på bekostnad av prestanda.</description>
 		<description lang="zh_CN">bSNES 的 libretro 分支。尽可能接近原始项目。[CR][CR][I]精确度[/I] 配置文件关注以性能为代价的精确度。</description>
+		<disclaimer lang="ca_ES">En record afectuós de Near / Byuu</disclaimer>
 		<disclaimer lang="cs_CZ">S láskou na památku Near / Byuu</disclaimer>
 		<disclaimer lang="da_DK">I kærligt minde om Near / Byuu</disclaimer>
 		<disclaimer lang="de_DE">In liebevoller Erinnerung an Near / Byuu</disclaimer>
